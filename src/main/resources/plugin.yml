@@ -1,0 +1,9 @@
+name: CombatTag
+version: '1.0'
+main: me.combat.CombatPlugin
+api-version: '1.21'
+commands:
+  friend:
+    description: Manage friends who don't put you in combat
+    usage: /friend <add|remove|list> [name]
+    aliases: [frd]
